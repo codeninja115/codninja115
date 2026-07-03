@@ -1,12 +1,51 @@
-<h1 align="center">Hi 👋, I'm Yusif</h1>
-<h3 align="center">A passionate Full Stack developer</h3>
+<h1 align="center">Full Stack Developer · React, Vue & Modern Web Architecture</h3>
 
-## 🛠 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,nuxtjs,tailwind,vite,nodejs,express,python,php,laravel,postgres,mysql,mongodb,redis,linux,docker,kubernetes,nginx,aws,githubactions,git,github,vscode,postman,cypress" />
+  I build reliable, maintainable web applications with a strong focus on front-end quality, clean architecture, and solid API integration.
 </p>
 
-## 🏅 HackerRank Certificates
+---
+
+## About
+
+Software developer with experience across the full stack — from UI and component design to backend services, databases, and deployment. I care about readable code, performance, accessibility, and building systems that are easy to extend over time.
+
+---
+
+## Skills
+
+**Frontend**  
+React · Vue · Nuxt · Next.js · TypeScript · Tailwind CSS · Responsive & accessible UI
+
+**Backend**  
+PHP · Laravel · Node.js · NestJS · Express · Python · REST APIs · Authentication & business logic
+
+**Data & Infrastructure**  
+PostgreSQL · MySQL · MongoDB · Redis · Docker · AWS · Nginx · Linux
+
+**AI & Tooling**  
+LLM API integration · AI-assisted development · Automation workflows · OpenAI API
+
+---
+
+## 🛠Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,nuxtjs,tailwind,vite,nodejs,express,nestjs,python,php,laravel,postgres,mysql,mongodb,redis,linux,docker,kubernetes,nginx,aws,githubactions,git,github,vscode,postman,cypress" />
+</p>
+
+---
+
+## 🎯Current Focus
+
+- Front-end architecture and state management
+- Performant, accessible user interfaces
+- Full stack feature development with clean API design
+- Practical AI integration in modern web applications
+
+---
+
+## 🏅 Certificates
 <table>
 	<tr>
 		<td>
@@ -44,19 +83,13 @@
 	</tr>
 </table>  
 
-## 🎯 Current Focus
-- Front-end architecture and state management
-- Building performant, accessible UIs
-- Clean component design and reusable patterns
 
-## 💼 What I Do
-- Develop modern front-end applications with React and Vue
-- Translate designs into responsive, high-quality UI
-- Integrate front-end apps with REST APIs
-- Collaborate across design and backend teams
+---
 
 ## 📫 Contact
 - GitHub: https://github.com/codeninja115
 - Email: codeninja115@gmail.com
 
-<img src="https://komarev.com/ghpvc/?username=codeninja115&label=Profile%20views&color=0e75b6&style=flat" alt="codeninja115" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=codeninja115&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
